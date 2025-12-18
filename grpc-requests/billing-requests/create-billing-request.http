@@ -1,0 +1,1 @@
+grpcurl -plaintext -d '{"patienti":"1234", "name":"John Doe", "email":"john.doe@example.com"}' localhost:9091 BillingService/GetBill

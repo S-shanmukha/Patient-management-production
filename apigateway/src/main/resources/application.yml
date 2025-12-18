@@ -1,0 +1,13 @@
+server:
+  port: 9007
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: patient-service
+          uri: http://demo-container:8080
+          predicates:
+            - Path=/api/patients/**
+          filters:
+            - RewritePath=/api/patients,/patients         
